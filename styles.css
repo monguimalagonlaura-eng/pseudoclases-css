@@ -1,0 +1,501 @@
+
+/* ===== CONFIGURACIÓN GENERAL ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #FFF5F5;
+    color: #573B49;
+}
+
+/* ===== ENCABEZADO ===== */
+.encabezado {
+    background: linear-gradient(135deg, #D98FA6, #B9A0D4);
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.encabezado h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+    letter-spacing: 3px;
+}
+
+.encabezado p {
+    font-size: 17px;
+    color: #fff8fc;
+    margin-bottom: 25px;
+}
+
+/* ===== MENÚ ===== */
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #85445E;
+    background: #FFF5F5;
+    padding: 12px 22px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #85445E;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* ===== CONTENIDO ===== */
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 35px 20px;
+}
+
+/* ===== SECCIONES ===== */
+main section {
+    background: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 18px;
+    border: 1px solid #F0D5DF;
+    box-shadow: 0 5px 18px rgba(133, 68, 94, 0.10);
+}
+
+main section h2 {
+    color: #A65378;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* ===== TARJETAS ===== */
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.ejemplo {
+    background: #FFF0F5;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #EAC6D5;
+    transition: 0.3s;
+}
+
+.ejemplo h3 {
+    color: #85445E;
+    margin-bottom: 12px;
+}
+
+.ejemplo p {
+    margin-bottom: 15px;
+    color: #765667;
+}
+
+/* ===== HOVER ===== */
+.btn-hover {
+    background: #D98FA6;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-hover:hover {
+    background: #85445E;
+    transform: scale(1.08);
+}
+
+/* ===== ACTIVE ===== */
+.btn-active {
+    background: #B9A0D4;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-active:active {
+    background: #85445E;
+    transform: scale(0.90);
+}
+
+/* ===== FOCUS ===== */
+.ejemplo input {
+    padding: 12px;
+    width: 100%;
+    border: 2px solid #EAC6D5;
+    border-radius: 10px;
+    outline: none;
+    background: white;
+}
+
+.ejemplo input:focus {
+    border-color: #B9A0D4;
+    background: #FAF5FF;
+}
+
+/* ===== FOCUS-WITHIN ===== */
+.ejemplo:focus-within {
+    border: 2px solid #B9A0D4;
+    background: #F8F0FC;
+}
+
+/* ===== PIE DE PÁGINA ===== */
+footer {
+    background: #85445E;
+    text-align: center;
+    padding: 25px;
+    color: white;
+}
+
+/* ===== DISEÑO RESPONSIVE ===== */
+@media (max-width: 650px) {
+    .tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+    .encabezado h1 {
+        font-size: 27px;
+    }
+}
+/* ===== PSEUDOCLASES DE FORMULARIOS ===== */
+
+/* CHECKED */
+.opcion {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.opcion input:checked {
+    accent-color: #D98FA6;
+    transform: scale(1.3);
+}
+
+/* DISABLED */
+.ejemplo input:disabled {
+    background: #EADDE3;
+    color: #999;
+    cursor: not-allowed;
+}
+
+/* ENABLED */
+.ejemplo input:enabled {
+    border-color: #D98FA6;
+}
+
+/* REQUIRED */
+.ejemplo input:required {
+    border-left: 5px solid #D98FA6;
+}
+
+/* VALID */
+.ejemplo input:valid {
+    border-color: #70B58A;
+    background: #F0FFF4;
+}
+
+/* INVALID */
+.ejemplo input:invalid {
+    border-color: #E57391;
+    background: #FFF0F3;
+}
+
+/* OPTIONAL */
+.ejemplo input:optional {
+    border-left: 5px solid #B9A0D4;
+}
+
+/* PLACEHOLDER-SHOWN */
+.ejemplo input:placeholder-shown {
+    background: #FFF5F8;
+    border-style: dashed;
+}
+/* ===== PSEUDOCLASES DE ESTRUCTURA ===== */
+
+.lista-estructura {
+    padding: 15px 15px 15px 35px;
+    background: #FFF5F8;
+    border-radius: 10px;
+}
+
+.lista-estructura li {
+    padding: 7px;
+    margin: 4px 0;
+}
+
+/* FIRST CHILD */
+.primero li:first-child {
+    background: #D98FA6;
+    color: white;
+}
+
+/* LAST CHILD */
+.ultimo li:last-child {
+    background: #B9A0D4;
+    color: white;
+}
+
+/* NTH CHILD */
+.segundo li:nth-child(2) {
+    background: #D98FA6;
+    color: white;
+}
+
+/* NTH LAST CHILD */
+.desde-final li:nth-last-child(2) {
+    background: #B9A0D4;
+    color: white;
+}
+
+/* FIRST OF TYPE */
+.primero-tipo p:first-of-type {
+    background: #D98FA6;
+    color: white;
+}
+
+/* LAST OF TYPE */
+.ultimo-tipo p:last-of-type {
+    background: #B9A0D4;
+    color: white;
+}
+
+/* NTH OF TYPE */
+.segundo-tipo p:nth-of-type(2) {
+    background: #D98FA6;
+    color: white;
+}
+
+/* NTH LAST OF TYPE */
+.desde-tipo p:nth-last-of-type(2) {
+    background: #B9A0D4;
+    color: white;
+}
+
+/* ONLY CHILD */
+.unico p:only-child {
+    background: #D98FA6;
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* ONLY OF TYPE */
+.unico-tipo p:only-of-type {
+    background: #B9A0D4;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.tipos {
+    background: #FFF5F8;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+.tipos p,
+.tipos h4,
+.unico-tipo p,
+.unico-tipo h4,
+.unico-tipo span {
+    padding: 8px;
+    margin: 5px 0;
+}
+/* ===== VARIABLES ROOT ===== */
+:root {
+    --rosa-principal: #D98FA6;
+    --lila-principal: #B9A0D4;
+    --vino-principal: #85445E;
+}
+
+/* ===== LINK ===== */
+.enlace-demo:link {
+    color: #D98FA6;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* ===== VISITED ===== */
+.enlace-demo:visited {
+    color: #85445E;
+}
+
+/* ===== TARGET ===== */
+.destino {
+    margin-top: 15px;
+    padding: 12px;
+    border-radius: 10px;
+    background: #FFF0F5;
+    border: 2px solid #EAC6D5;
+}
+
+.destino:target {
+    background: #D98FA6;
+    color: white;
+    border-color: #85445E;
+}
+
+/* ===== EMPTY ===== */
+.cuadro-vacio {
+    height: 55px;
+    border: 2px dashed #D98FA6;
+    border-radius: 10px;
+}
+
+.cuadro-vacio:empty {
+    background: #FCE4EC;
+}
+
+/* ===== NOT ===== */
+.prueba-not p:not(.especial) {
+    background: #FCE4EC;
+    color: #85445E;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 8px;
+}
+
+.prueba-not .especial {
+    background: #B9A0D4;
+    color: white;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 8px;
+}
+
+/* ===== IS ===== */
+.prueba-is :is(h4, h5) {
+    background: #D98FA6;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    margin: 5px;
+}
+
+/* ===== WHERE ===== */
+.prueba-where :where(h4, p) {
+    background: #F3EAF9;
+    color: #85445E;
+    padding: 12px;
+    border-radius: 8px;
+    margin: 5px;
+}
+
+/* ===== ROOT ===== */
+.prueba-root {
+    background: var(--rosa-principal);
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* BOTÓN FOCUS-VISIBLE */
+
+.boton-visible {
+    background-color: #D98FA6;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton-visible:focus,
+.boton-visible:focus-visible {
+    outline: 5px solid #85445E !important;
+    outline-offset: 6px;
+    box-shadow: 0 0 15px #D98FA6 !important;
+}
+
+
+/* :has() */
+.tarjeta-has {
+    padding: 15px;
+    background: #FFF0F5;
+    border-radius: 10px;
+}
+
+.tarjeta-has:has(input:checked) {
+    background-color: #E8D9F5 !important;
+    border: 3px solid #B9A0D4 !important;
+    box-shadow: 0 0 12px #B9A0D4;
+    border-radius: 10px;
+}
+
+/* :read-only */
+.ejemplo input:read-only {
+    background: #F3EAF9;
+    border-color: #B9A0D4;
+}
+
+/* :read-write */
+.ejemplo input:read-write {
+    border-color: #D98FA6;
+}
+
+/* :default */
+.ejemplo input:default {
+    accent-color: #D98FA6;
+}
+
+/* :indeterminate */
+#casilla-intermedia:indeterminate {
+    outline: 3px solid #B9A0D4;
+    outline-offset: 3px;
+    accent-color: #85445E;
+}
+
+/* :in-range */
+.ejemplo input:in-range {
+    border: 2px solid #70B58A;
+    background: #F0FFF4;
+}
+
+/* :out-of-range */
+.ejemplo input:out-of-range {
+    border: 2px solid #E57391;
+    background: #FFF0F3;
+}
+
+/* :lang() */
+
+p:lang(es) {
+    color: #85445E !important;
+    font-weight: bold;
+}
+
+p:lang(en) {
+    color: #9B70BD !important;
+    font-weight: bold;
+}
+
+/* :dir() */
+.ejemplo p:dir(rtl) {
+    background: #F3EAF9;
+    padding: 10px;
+    border-radius: 8px;
+}

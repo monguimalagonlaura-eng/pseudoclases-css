@@ -1,0 +1,397 @@
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS PseudoClass Lab</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header class="encabezado">
+        <h1>CSS PSEUDOCLASS LAB</h1>
+        <p>Explora, aprende y experimenta con las pseudoclases de CSS</p>
+
+        <nav>
+            <a href="#interaccion">Interacción</a>
+            <a href="#formularios">Formularios</a>
+            <a href="#estructura">Estructura</a>
+            <a href="#contenido">Contenido</a>
+            <a href="#avanzadas">Avanzadas</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="interaccion" class="zona-interaccion">
+
+    <h2>🖱️ Pseudoclases de interacción</h2>
+
+    <div class="tarjetas">
+
+        <article class="ejemplo">
+            <h3>:hover</h3>
+            <p>Pasa el mouse por el botón.</p>
+            <button class="btn-hover">Pasa el mouse</button>
+        </article>
+
+        <article class="ejemplo">
+            <h3>:active</h3>
+            <p>Mantén presionado el botón.</p>
+            <button class="btn-active">Haz clic aquí</button>
+        </article>
+
+        <article class="ejemplo">
+            <h3>:focus</h3>
+            <p>Selecciona el campo de texto.</p>
+            <input type="text" placeholder="Escribe tu nombre">
+        </article>
+
+        <article class="ejemplo">
+            <h3>:focus-within</h3>
+            <p>Haz clic dentro de esta tarjeta.</p>
+            <input type="text" placeholder="Escribe algo">
+        </article>
+
+    </div>
+
+</section>
+<section id="formularios">
+
+    <h2>📝 Pseudoclases de formularios</h2>
+
+    <div class="tarjetas">
+
+        <article class="ejemplo">
+            <h3>:checked</h3>
+            <p>Marca la casilla para ver el cambio.</p>
+            <label class="opcion">
+                <input type="checkbox">
+                Acepto los términos
+            </label>
+        </article>
+
+        <article class="ejemplo">
+            <h3>:disabled</h3>
+            <p>Este campo está deshabilitado.</p>
+            <input type="text" value="No puedes editarme" disabled>
+        </article>
+
+        <article class="ejemplo">
+            <h3>:enabled</h3>
+            <p>Este campo está habilitado.</p>
+            <input type="text" placeholder="Puedes escribir aquí">
+        </article>
+
+        <article class="ejemplo">
+            <h3>:required</h3>
+            <p>Este campo es obligatorio.</p>
+            <input type="text" placeholder="Nombre obligatorio" required>
+        </article>
+
+        <article class="ejemplo">
+            <h3>:valid y :invalid</h3>
+            <p>Escribe un correo electrónico válido.</p>
+            <input type="email" placeholder="ejemplo@gmail.com" required>
+        </article>
+
+        <article class="ejemplo">
+            <h3>:optional</h3>
+            <p>Este campo no es obligatorio.</p>
+            <input type="text" placeholder="Campo opcional">
+        </article>
+
+        <article class="ejemplo">
+            <h3>:placeholder-shown</h3>
+            <p>Observa el campo antes y después de escribir.</p>
+            <input type="text" placeholder="Escribe para probar">
+        </article>
+
+    </div>
+
+</section>
+<section id="estructura">
+
+    <h2>📦 Pseudoclases de estructura</h2>
+
+    <div class="tarjetas">
+
+        <article class="ejemplo">
+            <h3>:first-child</h3>
+            <p>Selecciona el primer elemento.</p>
+            <ul class="lista-estructura primero">
+                <li>Elemento 1</li>
+                <li>Elemento 2</li>
+                <li>Elemento 3</li>
+            </ul>
+        </article>
+
+        <article class="ejemplo">
+            <h3>:last-child</h3>
+            <p>Selecciona el último elemento.</p>
+            <ul class="lista-estructura ultimo">
+                <li>Elemento 1</li>
+                <li>Elemento 2</li>
+                <li>Elemento 3</li>
+            </ul>
+        </article>
+
+        <article class="ejemplo">
+            <h3>:nth-child(2)</h3>
+            <p>Selecciona el segundo elemento.</p>
+            <ul class="lista-estructura segundo">
+                <li>Elemento 1</li>
+                <li>Elemento 2</li>
+                <li>Elemento 3</li>
+                <li>Elemento 4</li>
+            </ul>
+        </article>
+
+        <article class="ejemplo">
+            <h3>:nth-last-child(2)</h3>
+            <p>Cuenta desde el final.</p>
+            <ul class="lista-estructura desde-final">
+                <li>Elemento 1</li>
+                <li>Elemento 2</li>
+                <li>Elemento 3</li>
+                <li>Elemento 4</li>
+            </ul>
+        </article>
+
+        <article class="ejemplo">
+            <h3>:first-of-type</h3>
+            <p>Selecciona el primer elemento de su tipo.</p>
+            <div class="tipos primero-tipo">
+                <p>Primer párrafo</p>
+                <h4>Un título</h4>
+                <p>Segundo párrafo</p>
+            </div>
+        </article>
+
+        <article class="ejemplo">
+            <h3>:last-of-type</h3>
+            <p>Selecciona el último párrafo.</p>
+            <div class="tipos ultimo-tipo">
+                <p>Primer párrafo</p>
+                <h4>Un título</h4>
+                <p>Último párrafo</p>
+            </div>
+        </article>
+
+        <article class="ejemplo">
+            <h3>:nth-of-type(2)</h3>
+            <p>Selecciona el segundo párrafo.</p>
+            <div class="tipos segundo-tipo">
+                <p>Primer párrafo</p>
+                <h4>Un título</h4>
+                <p>Segundo párrafo</p>
+                <p>Tercer párrafo</p>
+            </div>
+        </article>
+
+        <article class="ejemplo">
+            <h3>:nth-last-of-type(2)</h3>
+            <p>Cuenta los párrafos desde el final.</p>
+            <div class="tipos desde-tipo">
+                <p>Primer párrafo</p>
+                <p>Segundo párrafo</p>
+                <h4>Un título</h4>
+                <p>Último párrafo</p>
+            </div>
+        </article>
+
+        <article class="ejemplo">
+            <h3>:only-child</h3>
+            <p>Selecciona al único hijo.</p>
+            <div class="unico">
+                <p>Soy el único elemento.</p>
+            </div>
+        </article>
+
+        <article class="ejemplo">
+            <h3>:only-of-type</h3>
+            <p>Selecciona el único elemento de su tipo.</p>
+            <div class="unico-tipo">
+                <h4>Un título</h4>
+                <p>Un párrafo</p>
+                <span>Un texto</span>
+            </div>
+        </article>
+
+    </div>
+
+</section>
+
+   <section id="contenido">
+
+    <h2>🔗 Pseudoclases de enlaces y contenido</h2>
+
+    <div class="tarjetas">
+
+        <article class="ejemplo">
+            <h3>:link</h3>
+            <p>Enlace que todavía no has visitado.</p>
+            <a class="enlace-demo" href="https://www.wikipedia.org/" target="_blank">
+                Visitar Wikipedia
+            </a>
+        </article>
+
+        <article class="ejemplo">
+            <h3>:visited</h3>
+            <p>Enlace que ya has visitado.</p>
+            <a class="enlace-demo" href="https://www.google.com/" target="_blank">
+                Visitar Google
+            </a>
+        </article>
+
+        <article class="ejemplo">
+            <h3>:target</h3>
+            <p>Haz clic para llegar al cuadro destacado.</p>
+            <a class="enlace-demo" href="#destino">Ir al contenido</a>
+
+            <div id="destino" class="destino">
+                ¡Llegaste al elemento seleccionado!
+            </div>
+        </article>
+
+        <article class="ejemplo">
+            <h3>:empty</h3>
+            <p>El cuadro vacío cambia de apariencia.</p>
+            <div class="cuadro-vacio"></div>
+        </article>
+
+        <article class="ejemplo">
+            <h3>:not()</h3>
+            <p>Selecciona los párrafos que no tienen la clase especial.</p>
+
+            <div class="prueba-not">
+                <p>Texto normal</p>
+                <p class="especial">Texto especial</p>
+                <p>Otro texto normal</p>
+            </div>
+        </article>
+
+        <article class="ejemplo">
+            <h3>:is()</h3>
+            <p>Aplica el mismo estilo a varios elementos.</p>
+
+            <div class="prueba-is">
+                <h4>Título uno</h4>
+                <h5>Título dos</h5>
+                <p>Un párrafo</p>
+            </div>
+        </article>
+
+        <article class="ejemplo">
+            <h3>:where()</h3>
+            <p>Agrupa selectores con menor especificidad.</p>
+
+            <div class="prueba-where">
+                <h4>Encabezado de ejemplo</h4>
+                <p>Texto de demostración</p>
+            </div>
+        </article>
+
+        <article class="ejemplo">
+            <h3>:root</h3>
+            <p>Representa el elemento principal HTML.</p>
+            <div class="prueba-root">
+                Color principal obtenido de una variable CSS.
+            </div>
+        </article>
+
+           </section>
+
+        <!-- NUEVA SECCIÓN -->
+<section id="avanzadas">
+    <h2>✨ Pseudoclases avanzadas y de estado</h2>
+
+    <div class="tarjetas">
+
+        <article class="ejemplo">
+            <h3>:focus-visible</h3>
+            <p>Presiona TAB para seleccionar el botón.</p>
+         <button type="button" class="boton-visible">Seleccionar con teclado</button>
+        </article>
+
+        <article class="ejemplo">
+            <h3>:has()</h3>
+            <p>La tarjeta cambia cuando marcas la casilla.</p>
+            <div class="tarjeta-has">
+                <label><input type="checkbox"> Activar cambio de color</label>
+            </div>
+        </article>
+
+        <article class="ejemplo">
+            <h3>:read-only</h3>
+            <p>Este campo no permite modificaciones.</p>
+            <input type="text" value="Información protegida" readonly>
+        </article>
+
+        <article class="ejemplo">
+            <h3>:read-write</h3>
+            <p>Este campo permite escribir.</p>
+            <input type="text" placeholder="Puedes editarme">
+        </article>
+
+        <article class="ejemplo">
+            <h3>:default</h3>
+            <p>Identifica la opción seleccionada por defecto.</p>
+            <label><input type="radio" name="color" checked> Rosa</label>
+            <br>
+            <label><input type="radio" name="color"> Lila</label>
+        </article>
+
+        <article class="ejemplo">
+            <h3>:indeterminate</h3>
+            <p>Representa una casilla en estado intermedio.</p>
+            <input type="checkbox" id="casilla-intermedia">
+            <label for="casilla-intermedia">Casilla intermedia</label>
+        </article>
+
+        <article class="ejemplo">
+            <h3>:in-range</h3>
+            <p>Escribe un número entre 1 y 10.</p>
+            <input type="number" min="1" max="10" placeholder="Ejemplo: 5">
+        </article>
+
+        <article class="ejemplo">
+            <h3>:out-of-range</h3>
+            <p>Prueba un número menor que 1 o mayor que 10.</p>
+            <input type="number" min="1" max="10" placeholder="Ejemplo: 15">
+        </article>
+
+        <article class="ejemplo">
+            <h3>:lang()</h3>
+            <p lang="es">Este texto está en español.</p>
+
+            <p lang="en">This text is in English.</p>
+        </article>
+
+        <article class="ejemplo">
+            <h3>:dir()</h3>
+            <p dir="ltr">Texto de izquierda a derecha.</p>
+            <p dir="rtl">نص من اليمين إلى اليسار</p>
+        </article>
+
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <p>Proyecto educativo - Laboratorio de CSS</p>
+</footer>
+
+</body>
+<script>
+    const casilla = document.getElementById("casilla-intermedia");
+
+    casilla.indeterminate = true;
+
+    casilla.addEventListener("click", function () {
+        casilla.indeterminate = false;
+    });
+</script>
+</html>
